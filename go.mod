@@ -10,7 +10,7 @@ require (
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/client_golang/exp v0.0.0-20260820153414-89c60c055469
 	github.com/prometheus/client_model v0.6.3
-	github.com/urfave/cli/v3 v3.15.2
+	github.com/urfave/cli/v3 v3.16.2
 	go.yaml.in/yaml/v3 v3.0.6
 	golang.org/x/net v0.65.0
 	google.golang.org/protobuf v1.36.12
